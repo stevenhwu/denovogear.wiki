@@ -6,3 +6,4 @@ Squashing a branch before Issuing a pull request
 git checkout feature/xyz
 git rebase -i develop
 ```
+ 3. If needed issue `git mergetool -t meld` to resolve issues.  And `git rebase --continue` to continue
