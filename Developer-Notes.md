@@ -18,5 +18,11 @@ In order to build a Linux binary that will work on most systems, use an old vers
  2. Install Developer Toolset 2.1 from http://linux.web.cern.ch/linux/devtoolset/#dts21
  3. Extract CMake binary from http://www.cmake.org/download/
  4. Enable the toolset from the command line: `scl enable devtoolset-2 bash`
- 5. Configure DeNovoGear with the flags `-DBUILD_EXTERNAL_PROJECTS=1 -DUSE_STATIC_LIBS=1 -DCMAKE_BUILD_TYPE=Release`
+ 5. Configure and build DeNovoGear:
 
+    ```
+    cd ~/denovogear*/build
+    ~/cmake*/bin/cmake .. -DBUILD_EXTERNAL_PROJECTS=1 -DUSE_STATIC_LIBS=1 -DCMAKE_BUILD_TYPE=Release
+    make
+    make package
+    ```
