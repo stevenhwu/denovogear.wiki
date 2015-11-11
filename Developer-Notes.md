@@ -26,3 +26,10 @@ In order to build a Linux binary that will work on most systems, use an old vers
     make
     make package
     ```
+
+Counting The Number of Downloads
+================================
+
+```
+curl https://api.github.com/repos/denovogear/denovogear/releases | jq -r '.[].assets[] | [.["name"], .["download_count"]] | @csv'
+```
