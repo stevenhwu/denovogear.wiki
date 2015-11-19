@@ -33,3 +33,9 @@ Counting The Number of Downloads
 ```
 curl https://api.github.com/repos/denovogear/denovogear/releases | jq -r '.[].assets[] | [.["name"], .["download_count"]] | @csv'
 ```
+
+Verbose Output of Failed Tests
+==============================
+```
+env CTEST_OUTPUT_ON_FAILURE=1 ninja test
+```
