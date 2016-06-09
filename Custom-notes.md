@@ -14,7 +14,7 @@ ctest --output-on-failure -R ${name}
 - Create new folder ~/.local/boost_VER
 - In the downloaded boost folder; run the commands
 
-  $ `./bootstrap --prefix=/home/steven/include/boost_VER --with-toolset=clang --with-libraries=program_options,filesystem,system,test`
+  $ `./bootstrap.sh --prefix=/home/steven/include/boost_VER --with-toolset=clang --with-libraries=program_options,filesystem,system,test`
 
   $ `./b2`
 
@@ -26,4 +26,4 @@ ctest --output-on-failure -R ${name}
   If everything succeeded should see a lib and an include directory in /home/steven/include/boost_VER
 - Three different ways to get cmake to see the boost libraries and headers
 
-    Use cmake -DBOOST_ROOT=/home/steven/include/boost_VER ..
+    Use `cmake -DBOOST_ROOT=/home/steven/include/boost_VER ..`
